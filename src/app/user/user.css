@@ -1,0 +1,93 @@
+.login-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.login-header h2 {
+    font-family: 'Merriweather', serif;
+    color: #333333;
+    margin-bottom: 5px;
+    font-size: 1.5em;
+}
+
+.login-header h1 {
+    font-family: 'Merriweather', serif;
+    color: #4A0E72;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555555;
+    font-weight: 600;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="password"]:focus {
+    border-color: #7B24B1;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(123, 36, 177, 0.2);
+}
+
+.login-button {
+    background-color: #7B24B1;
+    color: #ffffff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: #6a0e9b;
+}
+
+.form-links {
+    margin-top: 25px;
+    font-size: 0.95em;
+}
+
+.form-links a {
+    color: #7B24B1;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.form-links a:hover {
+    text-decoration: underline;
+    color: #6a0e9b;
+}
+
+.form-links a:last-child {
+    margin-bottom: 0;
+}

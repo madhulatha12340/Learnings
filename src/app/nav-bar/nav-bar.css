@@ -1,0 +1,22 @@
+.nav-container{
+    background-color: #483AA0;
+   
+}
+.nav-container ul{
+   
+    display: inline-flex; 
+    list-style: none;
+    height: 100%;
+}
+.nav-container ul li{
+    margin: 15px;
+    
+    float: left;
+}
+.nav-container ul li a{
+    display: block;
+    text-decoration: none;
+    color: #ffff;
+   
+      
+}

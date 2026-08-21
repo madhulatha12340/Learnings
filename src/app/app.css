@@ -1,0 +1,13 @@
+.body-container{
+  display: flex;  
+}
+.left-nav-menu {
+    
+    width: 20%;
+    height: 450px;
+}
+.body-content{
+   
+    width: 80%;
+    height: 450px;
+}
